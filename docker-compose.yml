@@ -18,6 +18,8 @@ services:
     build: .
     environment:
       PORT: "3000"
+      GOMAXPROCS: "1"
+      GOGC: "off"
     deploy:
       resources:
         limits:
@@ -28,6 +30,8 @@ services:
     build: .
     environment:
       PORT: "3000"
+      GOMAXPROCS: "1"
+      GOGC: "off"
     deploy:
       resources:
         limits:
