@@ -1,7 +1,7 @@
 {
-  "participants": ["Pedro"],
-  "social": [],
-  "source-code-repo": "",
+  "participants": ["Pedro Henrique Barbosa"],
+  "social": ["https://github.com/pedrohsbarbosa99"],
+  "source-code-repo": "https://github.com/pedrohsbarbosa99/rinha-2026",
   "stack": ["go", "nginx"],
   "open_to_work": false
 }
