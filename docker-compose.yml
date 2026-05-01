@@ -18,6 +18,8 @@ services:
     image: pedrohsbarbosa99/rinha-2026-golang:0.0.1
     environment:
       PORT: "3000"
+      GOMAXPROCS: "1"
+      GOGC: "off"
     deploy:
       resources:
         limits:
@@ -28,6 +30,8 @@ services:
     image: pedrohsbarbosa99/rinha-2026-golang:0.0.1
     environment:
       PORT: "3000"
+      GOMAXPROCS: "1"
+      GOGC: "off"
     deploy:
       resources:
         limits:
